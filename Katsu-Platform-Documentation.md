@@ -44,9 +44,7 @@ Edit `.env.local` with your configuration values.
 
 5. Start the development server:
 
-npm run dev
-# or
-yarn dev
+npm run dev or yarn dev
 
 
 ## Development
