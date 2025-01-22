@@ -144,6 +144,9 @@ describe('Component/Feature', () => {
 ## 10. Timeline and Resources
 
 ### 10.1 Testing Schedule
+- 7 weeks
+
+### 10.2 Testing Schedule After Initiation
 - Unit testing: Throughout development
 - Integration testing: Feature completion
 - E2E testing: Sprint end
