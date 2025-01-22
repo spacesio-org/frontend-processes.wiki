@@ -205,4 +205,4 @@ describe('Component/Feature', () => {
 - Software Engineer: [Uche Omodu]
 - Software Engineer: [Cosmas Ezejiofor]
 - Product Manager: [Sophia Okoli]
-- QA Tester:[Olajide Ojo]
+- QA Tester: [Olajide Ojo]
