@@ -31,6 +31,15 @@ This document outlines our comprehensive testing approach for ensuring the quali
   - Navigation and routing
   - Form submissions
 
+### 2.3 End-to-End Testing
+- **Framework**: Cypress
+- **Focus Areas**:
+  - Critical user journeys
+  - Cross-browser functionality
+  - Authentication flows
+  - Error handling
+  - Real-world scenarios
+
 ## 3. Testing Strategy
 
 ### 3.1 Component Testing
@@ -110,6 +119,7 @@ describe('Component/Feature', () => {
 ### 6.2 Testing Tools
 - Jest for unit and integration tests
 - React Testing Library for component tests
+- Cypress for E2E tests
 
 ## 7. Test Data Management
 
